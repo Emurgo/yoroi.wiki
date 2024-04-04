@@ -23,8 +23,9 @@ What you should consider when reviewing and coding:
 * Don’t use `try` `catch` as part of the logic (errors should crash the app, exceptions should be handled and the app should respond)
 * Pay attention to the commit lint rules
 * Add tests (dahhh)
-* Think about your changes as a FSM (this will make other understand it clearly)
+* Think about your changes as a FSM (this will make others understand it clearly)
 * Don't be a "clever" dev, make it simple KISS
 * Add stories and cover all states specially the asynchronous ones
 * Pay attention to don't create a new user or a new use case for dev only
+* The smaller your PR is, the faster it will get merged (so it's your choice to breakdown your changes)
 
