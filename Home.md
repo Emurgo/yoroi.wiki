@@ -10,7 +10,7 @@ What you should consider when reviewing and coding:
 * Pay attention to null/undefined when checking (specially numbers + empty strings)
 * Prefer `??` for defaulting
 * Components should represent its intention (a Button should have an onPress prop, don't break known APIs)
-* DRY
+* DRY (remarks here, not always if over-eng to DRY, prefer readability)
 * Avoid margins (they are evil) (we won't approve the PR at all)
 * Optimize only if you can prove that is slow, or justify (a lot) the why
 * Avoid `typeof` prefer schemas and type guards
@@ -24,7 +24,7 @@ What you should consider when reviewing and coding:
 * Pay attention to the commit lint rules
 * Add tests (dahhh)
 * Think about your changes as a FSM (this will make others understand it clearly)
-* Don't be a "clever" dev, make it simple KISS
+* Don't be "clever", make it simple KISS (in short words don't over engineer simple things)
 * Add stories and cover all states specially the asynchronous ones
 * Pay attention to don't create a new user or a new use case for dev only
 * The smaller your PR is, the faster it will get merged (so it's your choice to breakdown your changes)
