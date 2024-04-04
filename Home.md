@@ -2,7 +2,7 @@
 
 What you should consider when reviewing and coding:
 
-* How declarative is it?
+* How declarative is it? (Always prioritize readability)
 * Avoid mutations (favour ISA)
 * Avoid index accessing (prefer deconstruction)
 * Prefer shorthand notations
