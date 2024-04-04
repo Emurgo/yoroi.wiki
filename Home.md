@@ -24,5 +24,6 @@ What you should consider when reviewing and coding:
 * Pay attention to the commit lint rules
 * Add tests (dahhh)
 * Think about your changes as a FSM (this will make other understand it clearly)
+* Don't be a "clever" dev, make it simple KISS
 * Add stories and cover all states specially the asynchronous ones
 
