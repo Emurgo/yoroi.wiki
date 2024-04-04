@@ -26,4 +26,5 @@ What you should consider when reviewing and coding:
 * Think about your changes as a FSM (this will make other understand it clearly)
 * Don't be a "clever" dev, make it simple KISS
 * Add stories and cover all states specially the asynchronous ones
+* Pay attention to don't create a new user or a new use case for dev only
 
