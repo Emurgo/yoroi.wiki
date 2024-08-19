@@ -1,4 +1,4 @@
-# Links
+# @yoroi/links
 
 ## Overview
 
@@ -14,3 +14,19 @@ Yoroi Deep Links: Supports the 'yoroi' URI scheme, tailored for interation with 
 ## Installation 
 
 [@yoroi/links](https://www.npmjs.com/package/@yoroi/links)
+
+# @yoroi/identicon
+
+## Overview
+
+The Identicon module for Yoroi to provide a visual representation of a wallet (pub-key) using identicons. Initially, this module leverages Blockies and Jazzicon algorithms to generate these visual identifiers.
+
+Features
+- Blockies Support: Generate identicons using the Blockies.
+- Headless Implementation: Provides a base64 representation of SVGs, enabling easy use across different platforms.
+- Jazzicons Support: Generate identicons using Jazzicon.
+
+## Installation 
+
+[@yoroi/identicon](https://www.npmjs.com/package/@yoroi/identicon)
+
