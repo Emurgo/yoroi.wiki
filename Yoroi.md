@@ -1,6 +1,4 @@
-# Yoroi
-
-## What is Yoroi
+# What is Yoroi
 
 Yoroi is a digital wallet application designed to help users safely store, manage, and interact with the cryptocurrency Cardano (ADA). It is a user-friendly software that allows individuals to access and manage their Cardano assets easily, whether they are on their computer or mobile device.
 
@@ -17,7 +15,7 @@ The design of Yoroi is clean and straightforward, ensuring that even those who a
 
 Overall, Yoroi is a secure, fast, and easy-to-use digital wallet specifically created for Cardano users. It empowers people to safely manage their cryptocurrency, participate in staking, and engage with the Cardano ecosystem in a way that is both accessible and reliable.
 
-## Purpose and mission
+# Purpose and mission
 
 Yoroi was developed with the primary purpose of providing a secure, lightweight, and user-friendly digital wallet for the Cardano (ADA) cryptocurrency. From its inception, Yoroi's mission has been to empower users to easily and safely manage their Cardano assets without requiring deep technical knowledge or complex setups. It was designed to be an accessible entry point into the Cardano ecosystem, ensuring that anyone, whether new to cryptocurrencies or experienced, could store, send, receive, and stake ADA with confidence.
 
