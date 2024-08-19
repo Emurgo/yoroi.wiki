@@ -11,6 +11,7 @@
 
 #### Design
 - [Color Palettes](https://www.figma.com/design/Ey4FrVVzQVBb8tXJCnfvYC/Color?node-id=24-324)
+- [Mobile Components](https://www.figma.com/design/cnvVqO3XxEPNFyE5qE1j2s/Components---Mobile?node-id=0-1&)
 
 ### Miscellaneous
 
