@@ -7,7 +7,7 @@
 
 #### APIs
 - [Wallet API v3.0.0 aka zero](https://zero.yoroiwallet.com/openapi/ui/static/index.html)
-- [CDN API v3.0.0 aka zero)(https://mainnet.processed-media.yoroiwallet.com/api-docs/swagger-ui.html)
+- [CDN API v3.0.0 aka zero](https://mainnet.processed-media.yoroiwallet.com/api-docs/swagger-ui.html)
 
 #### Design
 - [Color Palettes](https://www.figma.com/design/Ey4FrVVzQVBb8tXJCnfvYC/Color?node-id=24-324)
