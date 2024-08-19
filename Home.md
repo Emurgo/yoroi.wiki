@@ -1,4 +1,4 @@
-# Yoroi Wiki
+# Yoroi
 
 ## What is Yoroi
 
