@@ -11,6 +11,6 @@ Type-Safe Link Creation and Parsing: Utilizes TypeScript for ensuring the integr
 Configurable for Different Operations/Chains: Includes configurations for claim operations (configCardanoClaimV1) and legacy transfers (configCardanoLegacyTransfer), it can be extended.
 Yoroi Deep Links: Supports the 'yoroi' URI scheme, tailored for interation with Yoroi.
 
-### Installation 
+## Installation 
 
 [@yoroi/links](https://www.npmjs.com/package/@yoroi/links)
