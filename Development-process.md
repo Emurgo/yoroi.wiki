@@ -37,3 +37,53 @@ Instead of traditional daily meetings, which can sometimes be time-consuming and
 # Flow
 ![flow](https://github.com/user-attachments/assets/e98eee52-4aae-4793-9c32-5fbe9d8379ac)
 
+# Process summary
+
+### New Product Requirement (NPR) Initiation:
+
+The process begins when a new product requirement is identified by the Product and Business Unit (Product+BU). This requirement can come from market needs, customer feedback, or internal business strategies.
+
+###  Product Decision Context (PDC):
+
+Once the new requirement is recognized, the Product+BU team evaluates the context surrounding this requirement. This step is crucial for understanding the overall impact and aligning it with business goals. The team considers whether the requirement fits within the current product strategy and whether it is feasible from a technical and design perspective.
+
+###  Design Phase:
+
+If the requirement is approved in the PDC stage, it moves to the Design team. Here, the designers create mockups and information architecture (IA), visualizing how the new feature or product will look and function. This stage ensures that the design aligns with user experience goals and business objectives.
+
+### Analysis and Specifications:
+
+The Technical Leads (TL) take over in the Analysis phase, where they gather inputs from various stakeholders, including the product, design, and business teams. They create detailed specifications, outlining the technical requirements needed to implement the new feature. This involves considering backend, frontend, storage, security, and other technical aspects.
+
+### Preparation and Task Breakdown:
+
+After the specifications are finalized, the TL team prepares the project by breaking down the specs into executable tasks. These tasks are then categorized into Epics and further detailed to ensure clarity and feasibility.
+
+### Planning and Grooming:
+
+The Development Team begins with the Planning phase, where they define the goals for the upcoming cycle and prioritize tasks. Grooming is an ongoing process throughout the cycle, where tasks are reviewed, clarified, and refined as necessary to ensure they are ready for development.
+
+### Build Phase:
+
+Once tasks are clear and approved, the Development Team begins building the product. This involves writing code, integrating different components, and creating the actual software based on the specifications and designs.
+
+### Pull Request (PR) and Approval:
+
+After the development work is completed, a Pull Request (PR) is submitted for review. The code is thoroughly checked by peers to ensure quality, adherence to standards, and overall correctness. If the PR is approved, it moves to the next stage.
+
+### Quality Assurance (QA):
+
+The QA team tests the product to ensure it meets all the requirements and works as expected. This includes functional testing, performance testing, and regression testing to identify any issues or bugs that need fixing.
+
+### Security and Compliance:
+
+Following QA, the product undergoes a Security and Compliance review to ensure that it meets all necessary regulations and security standards. This step is critical to protect user data and maintain the integrity of the system.
+
+### Final Approval and Pre-Production:
+
+If the product passes all reviews, it receives final approval. The product then moves to the Pre-Production phase, where it is prepared for deployment. This stage involves updating technical/product documentation, and user acceptance testing (UAT) ensuring that everything UI/UX, flow, functionality, translations and copy are correct, and finalizing release notes.
+
+### Deployment:
+
+Finally, the product is deployed to production, making it available to users. This step marks the completion of the development cycle, and the team moves on to the next set of tasks or the next cycle.
+
