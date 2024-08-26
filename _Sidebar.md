@@ -4,6 +4,7 @@
 - [@yoroi/identicon](https://www.npmjs.com/package/@yoroi/identicon)
 - [@yoroi/explorers](https://www.npmjs.com/package/@yoroi/explorers)
 - [@yoroi/portfolio](https://www.npmjs.com/package/@yoroi/portfolio)
+- [@yoroi/dapp-connector](https://www.npmjs.com/package/@yoroi/dapp-connector)
 
 ### Docs & Specs
 
