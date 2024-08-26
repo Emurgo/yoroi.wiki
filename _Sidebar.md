@@ -3,6 +3,7 @@
 - [@yoroi/links](https://www.npmjs.com/package/@yoroi/links)
 - [@yoroi/identicon](https://www.npmjs.com/package/@yoroi/identicon)
 - [@yoroi/explorers](https://www.npmjs.com/package/@yoroi/explorers)
+- [@yoroi/portfolio](https://www.npmjs.com/package/@yoroi/portfolio)
 
 ### Docs & Specs
 
