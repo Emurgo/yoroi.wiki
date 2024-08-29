@@ -371,114 +371,118 @@ Request Launch dApp feature allow websites or apps (dApps), to launch their dApp
 
 # Future Roadmap
 
-- NFT Media Player
+- **NFT Media Player**
   
   An upcoming feature that will allow users to view and interact with their NFT assets directly within Yoroi, providing a richer and more engaging way to manage and showcase NFT collections.
 
-- Chaining Transactions
+- **Chaining Transactions**
 
   A feature that enables the execution of multiple transactions in a single sequence, improving efficiency and reducing the complexity of managing interconnected transactions.
 
-- UTXO Management
+- **UTXO Management**
 
   Enhances control over unspent transaction outputs (UTXOs), allowing users to manage and consolidate their UTXOs for more efficient transactions and better wallet performance.
 
-- Notifications
+- **Notifications**
 
   Provides real-time alerts and updates about wallet activities, such as incoming transactions or changes in wallet status, helping users stay informed and responsive.
 
-- Yoroi Design System (partnerships)
+- **Yoroi Design System (partnerships)**
 
   Develops a cohesive design framework to improve user interface and experience, with potential collaboration with other platforms to ensure consistency and ease of use.
 
-- Prediction Market
+- **Prediction Market**
 
   A feature that integrates prediction markets into Yoroi, allowing users to participate in forecasting future events and outcomes, potentially earning rewards based on their predictions.
 
-- Keystone HW Support
+- **Keystone HW Support**
 
   Expands Yoroi’s compatibility with Keystone hardware wallets, offering enhanced security and convenience for managing assets on supported hardware devices.
 
-- HW Suggestion
+- **HW Suggestion**
 
   A feature that provides recommendations for hardware wallets based on user needs and profitability, helping users choose the best hardware options for their investments.
 
-- More Off/On Ramp Integrations
+- **More Off/On Ramp Integrations**
 
   Introduces additional integration options for buying and selling ADA, enhancing user access to various financial platforms and increasing profitability through more diverse transaction channels.
 
-- Dashboard Single Wallet
+- **Dashboard Single Wallet**
 
   Offers a consolidated view of all activities and details related to a single wallet, providing users with an intuitive and comprehensive dashboard for managing their assets.
 
-- Dashboard All Wallets
+- **Dashboard All Wallets**
 
   Provides a unified interface for viewing and managing multiple wallets simultaneously, allowing users to track and control all their wallets from a single location.
 
-- Full Governance Management
+- **Full Governance Management**
 
   Extends capabilities for participating in Cardano's governance processes, including advanced tools for voting and managing governance actions across the network.
 
-- Automatic Withdrawal
+- **Automatic Withdrawal**
   
   A feature that automates the withdrawal of rewards or funds based on predefined criteria, streamlining the process and ensuring timely access to your assets.
 
-- Better Wallet Metadata
+- **Better Wallet Metadata**
 
   Improves the way wallet metadata is handled, enhancing the accuracy and usefulness of information related to transactions, addresses, and wallet settings.
 
-- Transaction Risk Management
+- **Transaction Risk Management**
   
   Introduces advanced tools to assess and manage the risks associated with transactions, helping users make informed decisions and avoid potential issues.
 
-- MultiSign Native Script
+- **MultiSign Native Script**
 
   Adds support for multi-signature transactions directly within Yoroi, increasing security by requiring multiple approvals before a transaction is executed.
 
-- Full BE Ownership
+- **Full BE Ownership**
 
   Involves full ownership of backend infrastructure, leading to reduced operational costs and improved control over the technical aspects of wallet management. (missing rewards calculation migration only)
 
-- DexHunter Integration
+- **DexHunter Integration**
 
   Integrates with DexHunter, a tool for optimizing decentralized exchange transactions, aiming to enhance trading efficiency and increase profitability.
 
-- Bring Integration
+- **Bring Integration**
   
   Incorporates Bring, a service for cash back, contributing to increased user profitability through better integration.
 
-- LiquidTokens Integration
+- **LiquidTokens Integration**
 
   Adds support for LiquidTokens, allowing for more flexible and efficient token transactions, which can enhance profitability and streamline asset management.
 
-- CIP 45 Support
+- **CIP 45 Support**
 
   Implements support for CIP 45, a Cardano Improvement Proposal that introduces new standards or features, ensuring Yoroi stays up-to-date with the latest network advancements.
 
-- Direct NFT Selling 
+- **Direct NFT Selling **
   
   Enables users to list and sell NFTs directly within Yoroi, providing a streamlined process for monetizing digital assets and potentially increasing user profitability.
 
-- NFT Marketplace Integration
+- **NFT Marketplace Integration**
   
   Integrates with NFT marketplaces, allowing users to trade and manage their NFTs more effectively, enhancing liquidity and profitability in the NFT space.
 
-- Yoroi Configuration Management
+- **Configuration Management**
   
   Provides advanced tools for managing and customizing Yoroi’s settings and preferences, offering users greater control over their wallet configuration.
 
-- Customizable Domain Setup
+- **Customizable Domain Setup**
   
   Allows for the customization of domain settings, potentially increasing the branding and profitability opportunities for users through personalized domain management.
 
-- Favourites Tokens/Addresses
+- **Favourites Tokens/Addresses**
 
   Allows users to personalize the order of their most trusted tokens and addresses.
 
-- Address Book
+- **Address Book**
   
   Allows users to create a list of known addresses to avoid mistakes while building transactions.
 
-- Reverse Domain Query
+- **Reverse Domain Query**
 
   Resolves from the address to the name (as in DNS protocol).
+
+- **Portfolio Baskets**
+
+  Allows users to group up tokens to categorize them.
