@@ -6,6 +6,7 @@
 - [@yoroi/portfolio](https://www.npmjs.com/package/@yoroi/portfolio)
 - [@yoroi/resolver](https://www.npmjs.com/package/@yoroi/resolver)
 - [@yoroi/dapp-connector](https://www.npmjs.com/package/@yoroi/dapp-connector)
+- [@yoroi/theme](https://www.npmjs.com/package/@yoroi/theme)
 
 ### Docs & Specs
 
