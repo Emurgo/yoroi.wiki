@@ -7,6 +7,7 @@
 - [@yoroi/resolver](https://www.npmjs.com/package/@yoroi/resolver)
 - [@yoroi/dapp-connector](https://www.npmjs.com/package/@yoroi/dapp-connector)
 - [@yoroi/theme](https://www.npmjs.com/package/@yoroi/theme)
+- [@yoroi/claim](https://www.npmjs.com/package/@yoroi/claim)
 
 ### Docs & Specs
 
