@@ -21,4 +21,4 @@
 
 ### Miscellaneous
 
-- [Deep links playground](https://yoroilinksgenerator.netlify.app)
+- [Deep links playground](https://yoroilinksgenerator.netlify.app) (omega version)
